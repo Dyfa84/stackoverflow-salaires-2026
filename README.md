@@ -4,6 +4,8 @@ Streamlit analytics app on the **Stack Overflow Developer Survey 2026**, for a s
 
 Group: FARES Fady (axis 1) and MORCIANO Cédric (axis 2).
 
+Live app: https://dyfa84-stackoverflow-salaires-2026-dashboard-d5usnb.streamlit.app
+
 ## Message for Apec
 
 In France, experience is what changes a developer's pay the most: the median pay goes from €32,500 (0 to 2 years of experience) to €75,000 (21 years and more).
