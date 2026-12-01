@@ -18,7 +18,7 @@ Every figure shows its population: who, which year, how many respondents.
 
 ## Run the app from a fresh clone
 
-Python 3.10 to 3.12.
+Python 3.11 to 3.14.
 
 ```bash
 git clone <repository-url>
